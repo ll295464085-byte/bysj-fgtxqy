@@ -1,0 +1,15 @@
+# Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+# Model checkpoints and incomplete downloads
+*.pth
+*.pt
+*.ckpt
+*.crdownload
+# Generated outputs, retaining the provided demo
+outputs/*
+!outputs/result.jpg
